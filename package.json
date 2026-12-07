@@ -39,7 +39,7 @@
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "jasmine": "^7.0.0",
-    "semantic-release": "^26.0.1"
+    "semantic-release": "^26.0.2"
   },
   "dependencies": {
     "ansi-colors": "^4.1.3",
